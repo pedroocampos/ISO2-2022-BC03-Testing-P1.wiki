@@ -1,3 +1,5 @@
+ #Resultados Testing Problema 1
+
 Aquí decimos toda la información que creemos necesaria acerca de los resultados del testing del Problema 1.
 
 En la carpeta /src/main/java/BC03/P1 podemos encontrar la clase Fecha.java (hecha por nuestros compañeros Raúl y Adrián) que implementa el método para ver si un año es bisiesto y el control de datos. También, tenemos la clase Prueba.java que implementa un ejemplo de ejecución de la clase Fecha. Y en la carpeta /src/test/java/BC03/P1 tenemos la clase que implementa las pruebas de la clase Fecha.java.
