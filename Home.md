@@ -6,7 +6,7 @@ En la carpeta /src/main/java/BC03/P1 podemos encontrar la clase Fecha.java (hech
 
 En cuanto a los resultados del testing, se encuentran en la carpeta target y hemos obtenido un 85% en la clase Fecha (que era la que se quería testear), pero obtenemos un 54% de cobertura general porque la clase Prueba no la testeamos, porque no es necesario, y eso empeora los resultados generales.
 
-![Imagen cobetura](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_cobertura.png)
+![Imagen cobertura](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_cobertura.png)
 
 En cuanto a los resultados del testing obtenemos lo siguiente:
 
