@@ -36,5 +36,5 @@ Aunque en la clase Prueba.java también nos salen errores no los corregiremos, p
 
 ### Plan de mantenimiento
 
-Dicho lo anterior, tenemos que solucionar dos errores UselessParentheses y SIC_INNER_SHOULD_BE_STATIC. Hemos decidido que ambos tengan prioridad baja dado que no afectan al funcionamiento del programa, y ambos cambios son totalmente viables y no hemos encontrado ningún posible conflicto. Todo esto se ha hablado con el representante del equipo Héctor Alberca y nos da el visto bueno, por lo que hoy Dario será el encargado de corregir esos cambios.
+Dicho lo anterior, tenemos que solucionar dos errores UselessParentheses y SIC_INNER_SHOULD_BE_STATIC. Hemos decidido que ambos tengan prioridad baja dado que no afectan al funcionamiento del programa, ambos cambios son totalmente viables y no hemos encontrado ningún posible conflicto. Todo esto se ha hablado con el representante del equipo Héctor Alberca y nos da el visto bueno, por lo que hoy Dario será el encargado de corregir esos cambios.
 
