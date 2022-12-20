@@ -22,4 +22,8 @@ Todas estas pruebas están documentadas en el propio código de la clase FechaTe
 
 # Mantenimiento
 
-Tras la generación de los informes correspondientes obtenemos los siguientes resultados basados en los análisis de PMD y FindBugs
+Tras la generación de los informes correspondientes obtenemos los siguientes resultados basados en los análisis de PMD y FindBugs:
+
+![Imagen PMD](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_pmd.png)
+![Imagen FindBugs](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_FindBugs.png)
+
