@@ -27,3 +27,14 @@ Tras la generación de los informes correspondientes obtenemos los siguientes re
 ![Imagen PMD](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_pmd.png)
 ![Imagen FindBugs](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/main/img/resultados_FindBugs.png)
 
+En base a los resultados obtenidos obtenemos los siguientes errores:
+* UnusedPrivateField dia y mes: Este error salta tanto en PMD como en FindBugs porque no usamos día y mes en ningún método pero no lo podemos corregir porque día y mes son parte de nuestro objeto Fecha aunque no se usen en ningún método.
+* UselessParentheses: Este error salta por el uso excesivo de paréntesis en el método comprobarBisiesto, por lo que lo corregiremos.
+* SIC_INNER_SHOULD_BE_STATIC: Este error nos sugiere poner como estática la clase de la excepción DatoInvalidoException, lo corregiremos.
+
+Aunque en la clase Prueba.java también nos salen errores no los corregiremos, porque no es el objetivo de la práctica.
+
+### Plan de mantenimiento
+
+Dicho lo anterior, tenemos que solucionar dos errores UselessParentheses y SIC_INNER_SHOULD_BE_STATIC. Hemos decidido que ambos tengan prioridad baja dado que no afectan al funcionamiento del programa, y ambos cambios son totalmente viables y no hemos encontrado ningún posible conflicto. Todo esto se ha hablado con el representante del equipo Héctor Alberca y nos da el visto bueno, por lo que hoy Dario será el encargado de corregir esos cambios.
+
