@@ -21,3 +21,5 @@ Los casos de prueba que hemos utilizado son los siguientes:
 Todas estas pruebas están documentadas en el propio código de la clase FechaTest.java
 
 # Mantenimiento
+
+Tras la generación de los informes correspondientes obtenemos los siguientes resultados basados en los análisis de PMD y FindBugs
