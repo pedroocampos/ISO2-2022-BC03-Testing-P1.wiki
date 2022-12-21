@@ -42,3 +42,7 @@ Dicho lo anterior, tenemos que solucionar dos errores UselessParentheses y SIC_I
 
 Hemos creado una única rama de Mantenimiento donde hemos realizado todos los cambios y hemos vuelto a ejecutar los análisis. No hemos visto oportuno crear más ramas porque no eran cambios importantes en la clase. Ahora en los informes no salen los errores que hemos solucionado.
 
+![Imagen PMD](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/Mantenimiento/img/new_resultados_pmd.png)
+![Imagen FindBugs](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/Mantenimiento/img/new_resultados_FindBugs.png)
+
+
