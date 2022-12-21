@@ -38,3 +38,7 @@ Aunque en la clase Prueba.java también nos salen errores no los corregiremos, p
 
 Dicho lo anterior, tenemos que solucionar dos errores UselessParentheses y SIC_INNER_SHOULD_BE_STATIC. Hemos decidido que ambos tengan prioridad baja dado que no afectan al funcionamiento del programa, ambos cambios son totalmente viables y no hemos encontrado ningún posible conflicto. Todo esto se ha hablado con el representante del equipo Héctor Alberca y nos da el visto bueno, por lo que hoy Dario será el encargado de corregir esos cambios.
 
+### Resultados de los cambios
+
+Hemos creado una única rama de Mantenimiento donde hemos realizado todos los cambios y hemos vuelto a ejecutar los análisis. No hemos visto oportuno crear más ramas porque no eran cambios importantes en la clase. Ahora en los informes no salen los errores que hemos solucionado.
+
