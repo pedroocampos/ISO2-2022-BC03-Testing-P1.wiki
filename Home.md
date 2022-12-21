@@ -45,6 +45,6 @@ Hemos creado una única rama de Mantenimiento donde hemos realizado todos los ca
 ![Imagen PMD](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/Mantenimiento/img/new_resultados_pmd.png)
 ![Imagen FindBugs](https://github.com/pedroocampos/ISO2-2022-BC03-Testing-P1/blob/Mantenimiento/img/new_resultados_FindBugs.png)
 
-Como se han solucionado los errores la versión de la clase Fecha pasa de 0.1.0 a 0.1.1 y se ha hecho un merge de ambas ramas actualizando la versión del proyecto de 1.0.0 -> 1.0.1
+Como se han solucionado los errores la versión de la clase Fecha pasa de 0.1.0 a 0.1.1 y se ha hecho un merge de la rama main y mantenimiento actualizando la versión del proyecto de 1.0.0 a 1.0.1
 
 
